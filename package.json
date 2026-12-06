@@ -1,0 +1,12 @@
+{
+  "name": "arena-hechiceros",
+  "version": "1.0.0",
+  "description": "Servidor multijugador de Arena de Hechiceros",
+  "main": "arena_servidor.js",
+  "scripts": {
+    "start": "node arena_servidor.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
